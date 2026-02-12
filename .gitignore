@@ -1,0 +1,16 @@
+# Created by pytest automatically.
+test/.pytest_cache/v
+.idea/
+.pytest_cache
+
+venv/
+log/
+
+*.session-journal
+*.session
+*.TAG
+*.whl
+*.json
+*.zip
+*.log
+__pycache__
